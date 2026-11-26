@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "harness": {
+      "command": "node",
+      "args": ["/opt/harness/mcp/request-human.mjs"]
+    }
+  }
+}

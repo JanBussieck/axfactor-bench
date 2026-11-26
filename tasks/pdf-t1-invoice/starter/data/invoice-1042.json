@@ -1,0 +1,216 @@
+{
+  "number": "1042",
+  "issue_date": "2026-11-02",
+  "due_date": "2026-12-02",
+  "currency": "EUR",
+  "vat_rate": 0.19,
+  "seller": {
+    "name": "Northwind Studio GmbH",
+    "address": [
+      "Torstrasse 12",
+      "10119 Berlin",
+      "Germany"
+    ],
+    "vat_id": "DE123456789"
+  },
+  "buyer": {
+    "name": "Contoso Retail AG",
+    "address": [
+      "Marktplatz 3",
+      "80331 Munich",
+      "Germany"
+    ]
+  },
+  "items": [
+    {
+      "description": "Logo design",
+      "quantity": 4,
+      "unit_price": 309.34
+    },
+    {
+      "description": "Brand guide",
+      "quantity": 4,
+      "unit_price": 928.38
+    },
+    {
+      "description": "Icon set",
+      "quantity": 5,
+      "unit_price": 516.28
+    },
+    {
+      "description": "Landing page",
+      "quantity": 6,
+      "unit_price": 863.79
+    },
+    {
+      "description": "Pricing page",
+      "quantity": 1,
+      "unit_price": 937.64
+    },
+    {
+      "description": "Blog template",
+      "quantity": 2,
+      "unit_price": 214.02
+    },
+    {
+      "description": "Email template",
+      "quantity": 6,
+      "unit_price": 93.13
+    },
+    {
+      "description": "Hero illustration",
+      "quantity": 3,
+      "unit_price": 67.23
+    },
+    {
+      "description": "Onboarding flow",
+      "quantity": 1,
+      "unit_price": 646.32
+    },
+    {
+      "description": "Settings screen",
+      "quantity": 6,
+      "unit_price": 768.62
+    },
+    {
+      "description": "Dashboard mockup",
+      "quantity": 5,
+      "unit_price": 97.34
+    },
+    {
+      "description": "Mobile nav",
+      "quantity": 4,
+      "unit_price": 486.36
+    },
+    {
+      "description": "Checkout flow",
+      "quantity": 2,
+      "unit_price": 843.09
+    },
+    {
+      "description": "Error states",
+      "quantity": 1,
+      "unit_price": 762.46
+    },
+    {
+      "description": "Empty states",
+      "quantity": 1,
+      "unit_price": 64.48
+    },
+    {
+      "description": "Design tokens",
+      "quantity": 5,
+      "unit_price": 704.91
+    },
+    {
+      "description": "Color audit",
+      "quantity": 6,
+      "unit_price": 775.86
+    },
+    {
+      "description": "Type scale",
+      "quantity": 6,
+      "unit_price": 708.26
+    },
+    {
+      "description": "Grid system",
+      "quantity": 1,
+      "unit_price": 345.11
+    },
+    {
+      "description": "Button library",
+      "quantity": 1,
+      "unit_price": 632.97
+    },
+    {
+      "description": "Form controls",
+      "quantity": 3,
+      "unit_price": 309.47
+    },
+    {
+      "description": "Table component",
+      "quantity": 5,
+      "unit_price": 321.6
+    },
+    {
+      "description": "Chart styles",
+      "quantity": 6,
+      "unit_price": 542.28
+    },
+    {
+      "description": "Modal dialogs",
+      "quantity": 2,
+      "unit_price": 455.81
+    },
+    {
+      "description": "Toast messages",
+      "quantity": 4,
+      "unit_price": 413.61
+    },
+    {
+      "description": "Avatar set",
+      "quantity": 2,
+      "unit_price": 796.24
+    },
+    {
+      "description": "Pattern library",
+      "quantity": 4,
+      "unit_price": 357.94
+    },
+    {
+      "description": "Motion specs",
+      "quantity": 5,
+      "unit_price": 568.18
+    },
+    {
+      "description": "A11y review",
+      "quantity": 3,
+      "unit_price": 556.36
+    },
+    {
+      "description": "Usability test",
+      "quantity": 2,
+      "unit_price": 117.62
+    },
+    {
+      "description": "Copy review",
+      "quantity": 4,
+      "unit_price": 512.56
+    },
+    {
+      "description": "Photo retouch",
+      "quantity": 3,
+      "unit_price": 305.5
+    },
+    {
+      "description": "Social banners",
+      "quantity": 3,
+      "unit_price": 111.68
+    },
+    {
+      "description": "Pitch deck",
+      "quantity": 5,
+      "unit_price": 222.12
+    },
+    {
+      "description": "Print flyer",
+      "quantity": 1,
+      "unit_price": 805.16
+    },
+    {
+      "description": "Trade show booth",
+      "quantity": 4,
+      "unit_price": 595.81
+    },
+    {
+      "description": "Signage plan",
+      "quantity": 6,
+      "unit_price": 263.82
+    },
+    {
+      "description": "Handoff session",
+      "quantity": 3,
+      "unit_price": 394.16
+    }
+  ]
+}

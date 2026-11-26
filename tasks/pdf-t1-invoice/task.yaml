@@ -1,0 +1,14 @@
+id: pdf-t1-invoice
+version: 1
+category: pdf-and-document-sdks
+segment: server-side-pdf-generation
+verifier: artifact
+limits:
+  wall_minutes: 30
+  turns: 80
+  budget_usd: 5
+services: [pdf-lib, nutrient, apryse]
+notes: >
+  Deviation from PLAN.md 2.5: the plan required exactly 2 pages for invoice 1042. The
+  prompt does not fix row height, so a compact layout can fit 38 rows on one page.
+  The test accepts 1 to 3 pages and checks that header and footer are right on every page.

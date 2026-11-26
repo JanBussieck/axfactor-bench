@@ -1,0 +1,6 @@
+# Week 1: confirm the Node package name and whether a trial key is needed.
+# Until then this fixture is a placeholder and the service is not run.
+service: nutrient
+display_name: the Nutrient Node.js SDK
+env: []
+api_hosts: []

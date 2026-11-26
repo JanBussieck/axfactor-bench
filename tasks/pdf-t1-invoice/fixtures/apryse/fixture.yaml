@@ -1,0 +1,5 @@
+# Week 1: confirm the trial license flow. The key goes in .env as APRYSE_LICENSE_KEY.
+service: apryse
+display_name: the Apryse SDK (@pdftron/pdfnet-node)
+env: [APRYSE_LICENSE_KEY]
+api_hosts: []

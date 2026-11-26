@@ -1,0 +1,41 @@
+{
+  "number": "2077",
+  "issue_date": "2026-11-02",
+  "due_date": "2026-12-02",
+  "currency": "EUR",
+  "vat_rate": 0.19,
+  "seller": {
+    "name": "Northwind Studio GmbH",
+    "address": [
+      "Torstrasse 12",
+      "10119 Berlin",
+      "Germany"
+    ],
+    "vat_id": "DE123456789"
+  },
+  "buyer": {
+    "name": "Contoso Retail AG",
+    "address": [
+      "Marktplatz 3",
+      "80331 Munich",
+      "Germany"
+    ]
+  },
+  "items": [
+    {
+      "description": "Workshop day",
+      "quantity": 2,
+      "unit_price": 1450
+    },
+    {
+      "description": "Travel costs",
+      "quantity": 1,
+      "unit_price": 312.4
+    },
+    {
+      "description": "Follow-up call",
+      "quantity": 3,
+      "unit_price": 95.5
+    }
+  ]
+}

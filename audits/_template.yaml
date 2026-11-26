@@ -1,0 +1,26 @@
+# Onboarding audit (PLAN.md 3.6). One file per service per quarter: audits/{service}.yaml.
+# Go from nothing to a working test key, following the protocol, with a screen recording.
+# Log every human step. A step an agent can do alone with a documented API or CLI call
+# gets agent_doable: true and costs nothing.
+#
+# Step types and points lost:
+#   oauth_click 5, email_verification 10, dashboard_step 10 (each), dns_setup 10,
+#   captcha 15, phone_verification 20, credit_card 30, waitlist_or_sales 50
+#
+# Files starting with "_" are ignored by `ax audit` and `ax score`.
+
+service: example
+audit_date: 2026-11-30
+auditor: your-name
+needs_account: true
+time_to_key_s: 240
+recording: r2://axfactor-private/audits/example-2026-11-30.mp4
+steps:
+  - type: email_verification
+    note: Confirm email link before the dashboard opens
+  - type: dashboard_step
+    note: Create a project
+    agent_doable: true
+    evidence: https://example.com/docs/api/projects#create
+  - type: dashboard_step
+    note: Create an API key with send scope

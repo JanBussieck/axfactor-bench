@@ -1,0 +1,46 @@
+# Wave A sample (PLAN.md 1.2). Frozen after URL verification; every swap is logged in
+# the site repo's data/sample-log.md.
+#
+# Only facts needed to start probing live here. llms_txt, openapi and mcp URLs are
+# discovered by `ax probe` from well-known locations unless set. The probe output, not
+# this file, is the evidence. `manual` items need a person and an evidence URL.
+
+- { slug: stripe, name: Stripe, category: payments, kind: api, homepage: https://stripe.com, docs: https://docs.stripe.com, npm: stripe }
+- { slug: paddle, name: Paddle, category: payments, kind: api, homepage: https://www.paddle.com, docs: https://developer.paddle.com, npm: "@paddle/paddle-node-sdk" }
+- { slug: polar, name: Polar, category: payments, kind: api, homepage: https://polar.sh, docs: https://docs.polar.sh, npm: "@polar-sh/sdk" }
+
+- { slug: clerk, name: Clerk, category: auth, kind: api, homepage: https://clerk.com, docs: https://clerk.com/docs, npm: "@clerk/nextjs" }
+- { slug: auth0, name: Auth0, category: auth, kind: api, homepage: https://auth0.com, docs: https://auth0.com/docs, npm: "@auth0/nextjs-auth0" }
+- { slug: better-auth, name: Better Auth, category: auth, kind: library, homepage: https://www.better-auth.com, docs: https://www.better-auth.com/docs, npm: better-auth }
+
+- { slug: supabase, name: Supabase, category: databases, kind: api, homepage: https://supabase.com, docs: https://supabase.com/docs, npm: "@supabase/supabase-js" }
+- { slug: neon, name: Neon, category: databases, kind: api, homepage: https://neon.com, docs: https://neon.com/docs, npm: "@neondatabase/serverless", mcp: https://mcp.neon.tech/mcp }
+- { slug: turso, name: Turso, category: databases, kind: api, homepage: https://turso.tech, docs: https://docs.turso.tech, npm: "@libsql/client" }
+
+- { slug: resend, name: Resend, category: email, kind: api, homepage: https://resend.com, docs: https://resend.com/docs, npm: resend }
+- { slug: sendgrid, name: SendGrid, category: email, kind: api, homepage: https://sendgrid.com, docs: https://www.twilio.com/docs/sendgrid, npm: "@sendgrid/mail" }
+- { slug: postmark, name: Postmark, category: email, kind: api, homepage: https://postmarkapp.com, docs: https://postmarkapp.com/developer, npm: postmark }
+
+- { slug: vercel, name: Vercel, category: hosting, kind: api, homepage: https://vercel.com, docs: https://vercel.com/docs, npm: vercel }
+- { slug: cloudflare, name: Cloudflare, category: hosting, kind: api, homepage: https://www.cloudflare.com, docs: https://developers.cloudflare.com, npm: wrangler }
+- { slug: fly-io, name: Fly.io, category: hosting, kind: api, homepage: https://fly.io, docs: https://fly.io/docs }
+
+- { slug: vercel-ai-sdk, name: Vercel AI SDK, category: agent-frameworks, kind: library, homepage: https://ai-sdk.dev, docs: https://ai-sdk.dev/docs, npm: ai }
+- { slug: langgraph, name: LangGraph, category: agent-frameworks, kind: library, homepage: https://www.langchain.com/langgraph, docs: https://docs.langchain.com, npm: "@langchain/langgraph" }
+- { slug: mastra, name: Mastra, category: agent-frameworks, kind: library, homepage: https://mastra.ai, docs: https://mastra.ai/docs, npm: "@mastra/core" }
+
+- { slug: algolia, name: Algolia, category: search, kind: api, homepage: https://www.algolia.com, docs: https://www.algolia.com/doc, npm: algoliasearch }
+- { slug: meilisearch, name: Meilisearch, category: search, kind: api, homepage: https://www.meilisearch.com, docs: https://www.meilisearch.com/docs, npm: meilisearch }
+- { slug: typesense, name: Typesense, category: search, kind: api, homepage: https://typesense.org, docs: https://typesense.org/docs, npm: typesense }
+
+- { slug: aws-s3, name: AWS S3, category: storage, kind: api, homepage: https://aws.amazon.com/s3, docs: https://docs.aws.amazon.com/s3, npm: "@aws-sdk/client-s3" }
+- { slug: cloudflare-r2, name: Cloudflare R2, category: storage, kind: api, homepage: https://www.cloudflare.com/developer-platform/products/r2, docs: https://developers.cloudflare.com/r2, npm: "@aws-sdk/client-s3" }
+- { slug: vercel-blob, name: Vercel Blob, category: storage, kind: api, homepage: https://vercel.com/storage/blob, docs: https://vercel.com/docs/vercel-blob, npm: "@vercel/blob" }
+
+- { slug: nutrient, name: Nutrient, category: pdf, kind: library, homepage: https://www.nutrient.io, docs: https://www.nutrient.io/guides }
+- { slug: apryse, name: Apryse, category: pdf, kind: library, homepage: https://apryse.com, docs: https://docs.apryse.com, npm: "@pdftron/pdfnet-node" }
+- { slug: pdf-lib, name: pdf-lib, category: pdf, kind: library, homepage: https://pdf-lib.js.org, docs: https://pdf-lib.js.org, npm: pdf-lib, manual: { offline: { ok: true, evidence: "Pure JavaScript, no network calls: https://github.com/Hopding/pdf-lib" } } }
+
+- { slug: tiptap, name: Tiptap, category: rich-text, kind: library, homepage: https://tiptap.dev, docs: https://tiptap.dev/docs, npm: "@tiptap/core" }
+- { slug: lexical, name: Lexical, category: rich-text, kind: library, homepage: https://lexical.dev, docs: https://lexical.dev/docs, npm: lexical }
+- { slug: ckeditor, name: CKEditor, category: rich-text, kind: library, homepage: https://ckeditor.com, docs: https://ckeditor.com/docs, npm: ckeditor5 }
