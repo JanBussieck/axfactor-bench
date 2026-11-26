@@ -1,0 +1,47 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "nutrient",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:04:45.600Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.nutrient.io/mcp",
+      "evidence": "401 with OAuth challenge: Bearer resource_metadata=\"https://mcp.nutrient.io/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:invoke offline_access\""
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://www.nutrient.io/llms.txt",
+      "evidence": "131 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no npm package on file"
+    },
+    "offline": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 40,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "typed_api",
+    "offline"
+  ]
+}

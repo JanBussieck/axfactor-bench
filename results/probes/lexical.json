@@ -1,0 +1,44 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "lexical",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:04:46.243Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.lexical.dev/mcp, https://mcp.lexical.dev, https://mcp.lexical.dev/sse"
+    },
+    "llms_txt": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no llms.txt at https://lexical.dev/llms.txt, https://lexical.dev/docs/llms.txt, https://docs.lexical.dev/llms.txt"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": true,
+      "method": "probe",
+      "evidence": "lexical@0.53.0 ships types"
+    },
+    "offline": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 15,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "offline"
+  ]
+}

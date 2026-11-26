@@ -1,0 +1,47 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "clerk",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:03:00.843Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.clerk.com/mcp",
+      "evidence": "initialize answered, about 60 tools listed"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://clerk.com/llms.txt",
+      "evidence": "50 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 40,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

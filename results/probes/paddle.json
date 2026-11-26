@@ -1,0 +1,47 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "paddle",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:03:00.869Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.paddle.com/mcp",
+      "evidence": "401 with OAuth challenge: Bearer error=\"unauthorized\", error_description=\"Authorization needed\", resource_metadata=\"https://mcp.paddle.com/.well-known/oauth-protected-resource\""
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://developer.paddle.com/llms.txt",
+      "evidence": "19 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 40,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

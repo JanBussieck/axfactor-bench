@@ -1,0 +1,45 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "apryse",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:04:45.953Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.apryse.com/mcp, https://mcp.apryse.com, https://mcp.apryse.com/sse"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://docs.apryse.com/llms.txt",
+      "evidence": "3233 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": true,
+      "method": "probe",
+      "evidence": "@pdftron/pdfnet-node@12.2.1 ships types"
+    },
+    "offline": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 30,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "offline"
+  ]
+}

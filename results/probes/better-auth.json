@@ -1,0 +1,46 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "better-auth",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:03:04.237Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.better-auth.com/mcp",
+      "evidence": "initialize answered, about 2 tools listed"
+    },
+    "llms_txt": {
+      "ok": false,
+      "method": "probe",
+      "url": "https://better-auth.com/llms.txt",
+      "evidence": "4 links, 3/4 sampled return 200; failing: https://mcp.better-auth.com/mcp (405)"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": true,
+      "method": "probe",
+      "evidence": "better-auth@1.7.28 ships types"
+    },
+    "offline": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 40,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "offline"
+  ]
+}

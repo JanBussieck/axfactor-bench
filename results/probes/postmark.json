@@ -1,0 +1,46 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "postmark",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:04:08.033Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.postmarkapp.com/mcp, https://mcp.postmarkapp.com, https://mcp.postmarkapp.com/sse"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://postmarkapp.com/llms.txt",
+      "evidence": "25 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 15,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

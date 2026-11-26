@@ -1,0 +1,46 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "typesense",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:04:44.047Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.typesense.org/mcp, https://mcp.typesense.org, https://mcp.typesense.org/sse"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://typesense.org/llms.txt",
+      "evidence": "19 links, 9/9 sampled return 200; rate-limited, not counted: https://threads.typesense.org/"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 15,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

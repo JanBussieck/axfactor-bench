@@ -1,0 +1,47 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "supabase",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:03:04.667Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.supabase.com/mcp",
+      "evidence": "401 with OAuth challenge: Bearer resource_metadata=\"https://mcp.supabase.com/.well-known/oauth-protected-resource/mcp\""
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://supabase.com/llms.txt",
+      "evidence": "45 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 40,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

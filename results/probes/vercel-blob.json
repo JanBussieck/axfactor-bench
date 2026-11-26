@@ -1,0 +1,47 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "vercel-blob",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:04:38.869Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.vercel.com",
+      "evidence": "401 with OAuth challenge: Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.vercel.com/.well-known/oauth-protected-resource\""
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://vercel.com/llms.txt",
+      "evidence": "104 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 40,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

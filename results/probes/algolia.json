@@ -1,0 +1,47 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "algolia",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:04:36.823Z",
+  "items": {
+    "mcp": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mcp.algolia.com/mcp",
+      "evidence": "401 with OAuth challenge: Bearer resource_metadata=\"https://mcp.algolia.com/.well-known/oauth-protected-resource\", scope=\"public\""
+    },
+    "llms_txt": {
+      "ok": false,
+      "method": "probe",
+      "url": "https://www.algolia.com/doc/llms.txt",
+      "evidence": "25 links, 0/10 sampled return 200; failing: https://www.algolia.com/specs/suggested-actions.yml (404), https://www.algolia.com/specs/crawler.yml (404), https://www.algolia.com/_llms/integrations.txt (404), https://www.algolia.com/specs/monitoring.yml (404), https://www.algolia.com/specs/advanced-personalization.yml (404), https://www.algolia.com/specs/abtesting.yml (404), https://www.algolia.com/specs/searchstats.yml (404), https://www.algolia.com/_llms/libraries-and-tools/api-clients/current.txt (404), https://www.algolia.com/specs/query-suggestions.yml (404), https://www.algolia.com/specs/recommend.yml (404)"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 25,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

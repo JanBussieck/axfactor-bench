@@ -1,0 +1,45 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "ckeditor",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:04:47.534Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.ckeditor.com/mcp, https://mcp.ckeditor.com, https://mcp.ckeditor.com/sse"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://ckeditor.com/llms.txt",
+      "evidence": "67 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": true,
+      "method": "probe",
+      "evidence": "ckeditor5@49.1.0 ships types"
+    },
+    "offline": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 30,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "offline"
+  ]
+}

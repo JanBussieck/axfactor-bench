@@ -1,0 +1,46 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "auth0",
+  "kind": "api",
+  "checked_at": "2026-11-25T10:03:05.128Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.auth0.com/mcp, https://mcp.auth0.com, https://mcp.auth0.com/sse"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://auth0.com/llms.txt",
+      "evidence": "40 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "openapi": {
+      "ok": null,
+      "method": "none",
+      "evidence": "no OpenAPI URL on file yet"
+    },
+    "sandbox": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 15,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "openapi",
+    "sandbox"
+  ]
+}

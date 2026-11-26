@@ -1,0 +1,45 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "mastra",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:04:35.317Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.mastra.ai/mcp, https://mcp.mastra.ai, https://mcp.mastra.ai/sse"
+    },
+    "llms_txt": {
+      "ok": true,
+      "method": "probe",
+      "url": "https://mastra.ai/llms.txt",
+      "evidence": "811 links, 10/10 sampled return 200"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": true,
+      "method": "probe",
+      "evidence": "@mastra/core@1.86.0 ships types"
+    },
+    "offline": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    }
+  },
+  "score": 30,
+  "unknown": [
+    "cli_json",
+    "skills",
+    "offline"
+  ]
+}

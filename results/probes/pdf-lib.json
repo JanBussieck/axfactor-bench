@@ -1,0 +1,43 @@
+{
+  "schema": "axfactor.probe/1",
+  "service": "pdf-lib",
+  "kind": "library",
+  "checked_at": "2026-11-25T10:04:44.417Z",
+  "items": {
+    "mcp": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no MCP server answered at https://mcp.pdf-lib.js.org/mcp, https://mcp.pdf-lib.js.org, https://mcp.pdf-lib.js.org/sse"
+    },
+    "llms_txt": {
+      "ok": false,
+      "method": "probe",
+      "evidence": "no llms.txt at https://pdf-lib.js.org/llms.txt, https://docs.pdf-lib.js.org/llms.txt"
+    },
+    "cli_json": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "skills": {
+      "ok": null,
+      "method": "none",
+      "evidence": "not checked yet"
+    },
+    "typed_api": {
+      "ok": true,
+      "method": "probe",
+      "evidence": "pdf-lib@1.17.1 ships types"
+    },
+    "offline": {
+      "ok": true,
+      "method": "manual",
+      "evidence": "Pure JavaScript, no network calls: https://github.com/Hopding/pdf-lib"
+    }
+  },
+  "score": 30,
+  "unknown": [
+    "cli_json",
+    "skills"
+  ]
+}
