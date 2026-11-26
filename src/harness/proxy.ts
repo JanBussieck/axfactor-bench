@@ -16,7 +16,7 @@ export const BASE_ALLOW = [
 
 /** Never reachable from a run: the site and the bench repo hold the hidden tests. */
 export function blockLists(): { hosts: string[]; urls: string[] } {
-  const repo = process.env.AX_BENCH_REPO ?? 'axfactor/axfactor-bench';
+  const repo = process.env.AX_BENCH_REPO ?? 'JanBussieck/axfactor-bench';
   return {
     hosts: ['axfactor.dev'],
     urls: [

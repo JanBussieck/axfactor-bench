@@ -1,12 +1,12 @@
 # Sandbox the agent runs in. Pinned so that every run in a round uses the same image.
 # The image hash is recorded on every run.
-FROM node:22.12-bookworm
+FROM node:22.12-bookworm-slim
 
 ARG CLAUDE_CODE_VERSION=2.1.322
 ARG PNPM_VERSION=10.32.1
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends git python3 python3-pip python3-venv ca-certificates curl jq ripgrep \
+ && apt-get install -y --no-install-recommends git python3 ca-certificates curl jq ripgrep procps \
  && rm -rf /var/lib/apt/lists/*
 
 RUN npm install -g "pnpm@${PNPM_VERSION}" "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" \

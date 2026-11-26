@@ -3,7 +3,7 @@
 You need Docker, Node 22 or later, pnpm and your own agent credentials.
 
 ```
-git clone https://github.com/{org}/axfactor-bench && cd axfactor-bench
+git clone https://github.com/JanBussieck/axfactor-bench && cd axfactor-bench
 git checkout {commit}            # the commit shown on the run or task page
 pnpm install
 pnpm ax images                   # builds the pinned sandbox and verifier images

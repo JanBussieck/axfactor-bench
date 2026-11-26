@@ -85,7 +85,21 @@ The `reference` agent applies the task's reference solution instead of running a
 check that a task can be solved for a service and that the harness works, without spending tokens.
 Reference runs are never scored.
 
+## Hidden tests in a public repo
+
+The tests are "hidden" from the agent during a run, not from the public. They are never copied
+into the sandbox, and the egress proxy blocks this repo and axfactor.dev. Anyone can read and
+audit them here. To blunt memorising, names and literal strings in each task (subjects, routes,
+amounts, invoice numbers) rotate as a new task version before a round. One canary task per wave
+is kept private and only reported as a category average.
+
+`pdf-t1-invoice` v1 was public before any scored run. It gets new strings as v2 before round 1.
+
 ## Status
+
+Not yet run end to end in Docker. The images build. The hidden tests and the reference solution
+were checked on the host (reference 9/9, empty starter 0/9, wrong font 8/9), and the unit tests pass.
+The first Docker run is the next step.
 
 Built:
 
